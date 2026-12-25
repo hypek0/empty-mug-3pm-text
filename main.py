@@ -1,13 +1,13 @@
-# Short entry about an empty mug and a signature ring.
+# An empty mug makes its afternoon case after six stapler refills.
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "3:04 p.m. ",
-        "Empty since the 2:47 refill you swore was the last ",
-        "— this ring is my signature ",
-        "on a contract you keep renewing.",
+        "Ava, it's 3 PM; empty since 1:15. ",
+        "I've watched you refill your stapler 6 times. ",
+        "Demote me and dust gets tenure. ",
+        "I'm your afternoon; refill me, please.",
     ]
     text = "".join(fragments)
     output_dir = Path("/output")
